@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 258" width="680" height="516">
+<defs>
+<linearGradient id="steel" x2="0" y2="1"><stop stop-color="#87a3b6"/><stop offset=".48" stop-color="#edf6fc"/><stop offset="1" stop-color="#7895ac"/></linearGradient>
+<pattern id="fins" width="9" height="8" patternUnits="userSpaceOnUse"><path stroke="#668a9f" d="M1 0v8M0 4h9"/></pattern>
+</defs>
+<rect width="340" height="258" fill="#182f40"/>
+<g fill="#f3f9ff" font-family="Segoe UI, sans-serif" font-size="15" font-weight="600" stroke-linejoin="round" stroke-linecap="round"><path fill="none" stroke="#7de2cf" stroke-width="13" d="M119 80h80l34 32M119 192h70l45-39"/>
+<rect x="22" y="68" width="107" height="139" rx="9" fill="#38576a" stroke="#aecada" stroke-width="3"/>
+<rect x="25" y="89" width="101" height="97" fill="url(#fins)"/>
+<path fill="#b3cbd9" d="M61 68V53h27v15"/><rect x="51" y="45" width="47" height="13" rx="6" fill="#ffc15c"/>
+<rect x="223" y="89" width="94" height="94" rx="14" fill="#44657b" stroke="#aacadd" stroke-width="3"/>
+<circle cx="219" cy="160" r="19" fill="url(#steel)"/><circle cx="219" cy="160" r="9" fill="#28485d"/>
+<circle cx="202" cy="83" r="11" fill="#ffc15c"/><path stroke="#183144" stroke-width="4" d="M196 78l12 10"/>
+<path stroke="#c5e7ff" fill="none" d="M75 31v10M202 69V33M75 211v13M165 203v20M231 179l26 23h20"/>
+<text x="16" y="24">Tutup radiator</text><text x="181" y="24">Termostat</text>
+<text x="251" y="134">Mesin</text><text x="35" y="243">Radiator</text><text x="143" y="243">Selang</text><text x="266" y="221">Pompa</text></g></svg>

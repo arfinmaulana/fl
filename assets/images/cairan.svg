@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 142" width="680" height="284">
+<defs>
+<linearGradient id="steel" x2="0" y2="1"><stop stop-color="#87a3b6"/><stop offset=".48" stop-color="#edf6fc"/><stop offset="1" stop-color="#7895ac"/></linearGradient>
+<pattern id="fins" width="9" height="8" patternUnits="userSpaceOnUse"><path stroke="#668a9f" d="M1 0v8M0 4h9"/></pattern>
+</defs>
+<rect width="340" height="142" fill="#182f40"/>
+<g fill="#f3f9ff" font-family="Segoe UI, sans-serif" font-size="15" font-weight="600" stroke-linejoin="round" stroke-linecap="round"><rect x="14" y="14" width="312" height="114" rx="8" fill="#e5f4fa"/>
+<path fill="#096e68" d="M14 24h312v28H14z"/>
+<text x="28" y="44">CAIRAN PENDINGIN</text>
+<g fill="#15354a"><text x="28" y="79">Spesifikasi</text><text x="161" y="79">Kode pabrikan</text><text x="28" y="109">Jenis</text><text x="161" y="109">Siap pakai</text></g>
+<path stroke="#547285" d="M28 88h280"/></g><g></g></svg>

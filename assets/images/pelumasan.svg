@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 238" width="680" height="476">
+<defs>
+<linearGradient id="steel" x2="0" y2="1"><stop stop-color="#87a3b6"/><stop offset=".48" stop-color="#edf6fc"/><stop offset="1" stop-color="#7895ac"/></linearGradient>
+<pattern id="fins" width="9" height="8" patternUnits="userSpaceOnUse"><path stroke="#668a9f" d="M1 0v8M0 4h9"/></pattern>
+</defs>
+<rect width="340" height="238" fill="#182f40"/>
+<g fill="#f3f9ff" font-family="Segoe UI, sans-serif" font-size="15" font-weight="600" stroke-linejoin="round" stroke-linecap="round"><g stroke="#0f2231" stroke-width="3">
+<path fill="#829db0" d="M64 95h175v74H64z"/><path fill="#415e74" d="M81 168h149l-10 35H96z"/>
+<path fill="#f6b84b" d="M95 185h121l-4 11H102z"/>
+<rect x="47" y="77" width="202" height="35" rx="11" fill="url(#steel)"/>
+<path fill="#456278" d="M82 70v-9h36v16H82z"/>
+<rect x="75" y="55" width="50" height="14" rx="5" fill="#ffc15c"/>
+<circle cx="99" cy="142" r="21" fill="url(#steel)"/><circle cx="99" cy="142" r="9" fill="#42586e"/>
+<rect x="147" y="125" width="40" height="43" rx="8" fill="url(#steel)"/>
+</g>
+<path stroke="#ffd06b" stroke-width="5" fill="none" d="M268 74l-62 116"/>
+<circle cx="275" cy="63" r="14" stroke="#ffd06b" stroke-width="7" fill="none"/>
+<path fill="none" stroke="#c5e7ff" d="M100 31v19M275 31v10M50 143h24M167 122v-17h-18M242 193h30v13"/>
+<text x="12" y="23">Tutup pengisian</text><text x="187" y="23">Batang pengukur</text>
+<text x="9" y="132">Pompa</text><text x="115" y="101" fill="#102d40">Saringan</text><text x="246" y="224">Bak oli</text></g></svg>

@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="512" height="512" role="img"><title>B · Tetes</title>
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#18b8a9"/><stop offset="1" stop-color="#006d71"/></linearGradient></defs>
+<rect x="3" y="7" width="122" height="118" rx="32" fill="#00555b"/><rect x="3" y="2" width="122" height="118" rx="32" fill="url(#bg)"/><g>
+<path fill="white" d="M64 14C56 28 30 49 30 72a34 34 0 0 0 68 0C98 49 72 28 64 14Z"/><path d="M54 56Q54 52 58 54L81 68Q84 70 81 72L58 86Q54 88 54 84Z" fill="#038780"/></g></svg>
